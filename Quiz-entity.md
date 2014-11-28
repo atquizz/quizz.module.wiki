@@ -10,7 +10,7 @@
 - [x] Update quiz & question relationship
   - [x] Rename results.{nid,vid} 
 - [x] Missing language column in quiz 
-- [ ] Update views integration
+- [x] Update views integration
 
 ## Quiz type entity
 
@@ -84,8 +84,8 @@
 
 - [x] [Bug] Quiz entity load is not working correctly 
 - [x] Define metadata for quiz entity 
-- [ ] Correct quiz access checking 
 - [x] Update quiz_stats.module to work with quiz entity 
+- [ ] Correct quiz access checking
 
 ### Migrate 
 
@@ -102,14 +102,12 @@
 - [x] Remove 'quiz' entity — Drop {quiz_node_properties} 
 - [x] Add redirect node/add/quiz => quiz/add 
 - [x] Add body field to all new quiz type
-- [x] Custom URI for each quiz type Postponed]
+- [x] Change tab title "Edit" to "Settings" at /admin/structure/quiz/manage/quiz 
+- [x] What's {quiz_terms}?
+- [x] Rename {quiz_user_settings}.nid => qid
+- [x] Is hook_quiz_view still needed?
 - [ ] Support pathauto module 
 - [ ] [Open/Close Date AND Time?](https://www.drupal.org/node/505676)
 - [ ] [Quiz doesn't handle daylight savings time](https://www.drupal.org/node/1337758)
 - [ ] Question settings per quiz type 
-- [x] Change tab title "Edit" to "Settings" at /admin/structure/quiz/manage/quiz 
-- [x] What's {quiz_terms}?
-- [ ] Get rid of $_SESSION directly usage 
-- [ ] Rename {quiz_user_settings}.nid => qid
 - [ ] Drop {quiz_user_settings} and related code.
-- [ ] Is hook_quiz_view still needed? 
