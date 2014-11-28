@@ -103,7 +103,6 @@
 - [x] Add redirect node/add/quiz => quiz/add 
 - [x] Add body field to all new quiz type
 - [x] Change tab title "Edit" to "Settings" at /admin/structure/quiz/manage/quiz 
-- [x] What's {quiz_terms}?
 - [x] Rename {quiz_user_settings}.nid => qid
 - [x] Is hook_quiz_view still needed?
 - [ ] Support pathauto module 
