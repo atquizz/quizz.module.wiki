@@ -67,7 +67,7 @@
 
 - [x] Convert question node types to question bundles
 - [x] Upgrade path test cases
-- [ ] Convert question nodes to question entities
+- [x] Convert question nodes to question entities
 - [ ] Role which can manage nodes, they should be granted 'administer quiz questions' on migrate.
 
 ## Misc
@@ -84,7 +84,6 @@
 - [x] Remove {quiz_question_properties}
 - [x] Find and fix node_build_content()
 - [x] Find & fix 'question node'
-- [ ] Follow
 - [ ] Find and fix 'field_image' — ddlines
 - [ ] variable_set('node_options_…
 - [ ] Merge commit 844b21d2e07b4f2d7e42f6fa06c9b3fb7c889aa7
