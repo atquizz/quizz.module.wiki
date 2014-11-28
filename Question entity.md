@@ -59,6 +59,7 @@
 - [x] Disable question types when module disabled.
 - [x] Missing language column
 - [x] /quiz-question/%/revisions
+- [ ] Convert global configuration to question type entity
 - [ ] Check `$form['quiz_global_settings']['quiz_index_questions']`
 - [ ] Test question permissions
 - [ ] quiz-question/add should be an admin path
