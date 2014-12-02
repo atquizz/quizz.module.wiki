@@ -1,1 +1,1 @@
-- [ ] Commit 5c6c2da3e9c47a8a8a194fcf2d074b3cb078f20d, drupal.org#2382143
+- [ ] Commit [5c6c2da3e9c47a8a8a194fcf2d074b3cb078f20d](https://github.com/drupalprojects/quiz/commit/5c6c2da3e9c47a8a8a194fcf2d074b3cb078f20d), drupal.org#2382143
