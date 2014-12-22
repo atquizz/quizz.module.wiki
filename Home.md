@@ -5,4 +5,5 @@ Welcome to the quizz.module wiki!
 
 ### DO Links
 
+1. https://www.drupal.org/project/issues/2370823?status[]=1&status[]=13
 1. https://www.drupal.org/node/add/project-issue/2370823
