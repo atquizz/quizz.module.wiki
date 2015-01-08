@@ -9,6 +9,16 @@ Welcome to the quizz.module wiki!
 1. https://www.drupal.org/project/issues/2370823?status[]=1&status[]=13
 1. https://www.drupal.org/node/add/project-issue/2370823
 
+### Drush commands
+
+    drush dl -y --package-handler=git_drupalorg quizz-7.x-6.x-dev \
+      quizz_cloze-7.x-6.x-dev \
+      quizz_matching-7.x-6.x-dev \
+      quizz_multichoice-7.x-6.x-dev \
+      quizz_text-7.x-6.x-dev
+
+#### Download modules
+
 ### Wishlist
 
 - Use quizz to create poll/survey
